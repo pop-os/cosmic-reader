@@ -1,2 +1,2 @@
-open-file = Atvērt failu
-no-file-open = Nav atvērts neviens fails
+open-file = Atvērt datni
+no-file-open = Nav atvērts neviena datne
