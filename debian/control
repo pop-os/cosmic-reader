@@ -6,9 +6,6 @@ Build-Depends:
     clang,
     debhelper-compat (=13),
     just,
-    libxkbcommon-dev,
-    pkg-config,
-    rust-all,
     libfontconfig-dev,
     libfreetype-dev,
     libgumbo-dev,
@@ -19,6 +16,10 @@ Build-Depends:
     libleptonica-dev,
     libopenjp2-7-dev,
     libtesseract-dev,
+    libxkbcommon-dev,
+    pkg-config,
+    rust-all,
+    unzip,
 Standards-Version: 4.6.2
 Homepage: https://github.com/pop-os/cosmic-reader
 
